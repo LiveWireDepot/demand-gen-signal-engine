@@ -6,6 +6,8 @@ I built a research workflow that keeps those two judgments visible. It turns dat
 
 [Walk through three fictional accounts](#walkthrough) · [See how the engine works](#how-it-works) · [Read the measurement plan](#how-id-measure-it)
 
+**[Watch the Signal Engine walkthrough (1:15)](Signal-Engine-Remotion.mp4)**
+
 ## Walkthrough
 
 Assume you market scheduling software to multisite service businesses. Your team can review only a few accounts this week. All account names, excerpts, and dates below are fictional. Open each card to see the decision and the evidence behind it.
